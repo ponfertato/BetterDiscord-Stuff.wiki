@@ -16,6 +16,7 @@
   *  _plugins_: `ln -s <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>/plugins /home/<ИМЯ ПОЛЬЗОВАТЕЛЯ>/.var/app/com.discordapp.Discord/config/BetterDiscord`
   *  _themes_: `ln -s <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>/themes /home/<ИМЯ ПОЛЬЗОВАТЕЛЯ>/.var/app/com.discordapp.Discord/config/BetterDiscord`
 4. Запустить Discord, зайти в настройки и включить необходимые плагины/темы
+
 **ВАЖНО!** Если ваш репозиторий находится не внутри контейнера вам необходимо выдать разрешение на использование папки вручную!!!
 
 ***

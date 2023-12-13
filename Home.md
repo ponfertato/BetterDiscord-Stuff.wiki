@@ -4,6 +4,7 @@
 1. Клонировать репозиторий командой `git clone https://github.com/ponfertato/BetterDiscord-Stuff.git` в удобное для вас место
 2. Удалить оригинальные папки по пути `C:\Users\<ИМЯ ПОЛЬЗОВАТЕЛЯ>\AppData\Roaming\BetterDiscord` (папки _plugins_ и _themes_)
 3. Создать символьный ссылки на папки:
+  *  _plugins_: `mklink /D C:\Users\<ИМЯ ПОЛЬЗОВАТЕЛЯ>\AppData\Roaming\BetterDiscord\data <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>\data`
   *  _plugins_: `mklink /D C:\Users\<ИМЯ ПОЛЬЗОВАТЕЛЯ>\AppData\Roaming\BetterDiscord\plugins <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>\plugins`
   *  _themes_: `mklink /D C:\Users\<ИМЯ ПОЛЬЗОВАТЕЛЯ>\AppData\Roaming\BetterDiscord\themes <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>\themes`
 4. Запустить Discord, зайти в настройки и включить необходимые плагины/темы
@@ -13,6 +14,7 @@
 1. Клонировать репозиторий командой `git clone https://github.com/ponfertato/BetterDiscord-Stuff.git` в удобное для вас место
 2. Удалить оригинальные папки по пути `/home/<ИМЯ ПОЛЬЗОВАТЕЛЯ>/.var/app/com.discordapp.Discord/config/BetterDiscord` (папки _plugins_ и _themes_)
 3. Создать символьный ссылки на папки:
+  *  _plugins_: `ln -s <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>/data /home/<ИМЯ ПОЛЬЗОВАТЕЛЯ>/.var/app/com.discordapp.Discord/data/BetterDiscord`
   *  _plugins_: `ln -s <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>/plugins /home/<ИМЯ ПОЛЬЗОВАТЕЛЯ>/.var/app/com.discordapp.Discord/config/BetterDiscord`
   *  _themes_: `ln -s <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>/themes /home/<ИМЯ ПОЛЬЗОВАТЕЛЯ>/.var/app/com.discordapp.Discord/config/BetterDiscord`
 4. Запустить Discord, зайти в настройки и включить необходимые плагины/темы

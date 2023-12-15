@@ -10,6 +10,14 @@
 4. Запустить Discord, зайти в настройки и включить необходимые плагины/темы
 
 ### Linux
+#### Native
+1. Клонировать репозиторий командой `git clone https://github.com/ponfertato/BetterDiscord-Stuff.git` в удобное для вас место
+2. Удалить оригинальные папки по пути `/home/<ИМЯ ПОЛЬЗОВАТЕЛЯ>/.var/app/com.discordapp.Discord/config/BetterDiscord` (папки _plugins_ и _themes_)
+3. Создать символьный ссылки на папки:
+  *  _plugins_: `ln -s <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>/data /home/<ИМЯ ПОЛЬЗОВАТЕЛЯ>/.config/BetterDiscord`
+  *  _plugins_: `ln -s <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>/plugins /home/<ИМЯ ПОЛЬЗОВАТЕЛЯ>/.config/BetterDiscord`
+  *  _themes_: `ln -s <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>/themes /home/<ИМЯ ПОЛЬЗОВАТЕЛЯ>/.config/BetterDiscord`
+4. Запустить Discord, зайти в настройки и включить необходимые плагины/темы
 #### Flatpak
 1. Клонировать репозиторий командой `git clone https://github.com/ponfertato/BetterDiscord-Stuff.git` в удобное для вас место
 2. Удалить оригинальные папки по пути `/home/<ИМЯ ПОЛЬЗОВАТЕЛЯ>/.var/app/com.discordapp.Discord/config/BetterDiscord` (папки _plugins_ и _themes_)
